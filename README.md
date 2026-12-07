@@ -7,7 +7,6 @@ This repository contains my Week 4 practical cybersecurity project completed as 
 The project involved a four-milestone black-box penetration-testing assessment of the Mediroza General Hospital website. The objective was to practise reconnaissance, web application security assessment, PDF password recovery, database exposure investigation and professional security reporting.
 
 Project Details
-
 - Training: NetworkWalks Cybersecurity Training
 - Batch: B084
 - Project: Week 4 – Mediroza General Hospital
