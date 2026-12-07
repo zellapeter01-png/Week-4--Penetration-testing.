@@ -9,7 +9,7 @@ The project involved a four-milestone black-box penetration-testing assessment o
 Project Details
 
 - Training: NetworkWalks Cybersecurity Training
-- Batch: B083
+- Batch: B084
 - Project: Week 4 – Mediroza General Hospital
 - Assessment Type: Black-Box Web Application Penetration Testing
 - Testing Environment: Kali Linux
